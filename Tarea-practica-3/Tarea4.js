@@ -14,13 +14,7 @@ const datos = readline.createInterface({
 datos.question ("Ingrese el nombre del usuario: ", (nombre)=>{
     datos.question("Ingrese la edad del usuario: ", (edad)=>{
         datos.question("Ingrese la experiencia del usuario: ", (experiencia)=>{
-            
-            if (edad > 18 && experiencia > 0){
-                console.log(`El candidato ${nombre} es valido`)
-            }else{
-                console.log(`EL candidato ${nombre} no cumple los requisitos`)
-            }
-            datos.close();
+        
         })
     })
 })
